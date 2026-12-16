@@ -25,6 +25,7 @@ Most of my work sits between the frontend and the CMS: multi-tenant Next.js arch
 | --- | --- | --- |
 | [sanity-plugin-seofields](https://sanity-plugin-seofields.thehardik.in) | SEO for Sanity Studio: meta tags, Open Graph, Schema.org JSON-LD, an audit dashboard and frontend helpers | [![npm](https://img.shields.io/npm/v/sanity-plugin-seofields?style=flat-square&color=555&label=npm)](https://www.npmjs.com/package/sanity-plugin-seofields) [![downloads](https://img.shields.io/npm/dt/sanity-plugin-seofields?style=flat-square&color=555)](https://www.npmjs.com/package/sanity-plugin-seofields) |
 | [sanity-plugin-analytics](https://sanity-plugin-analytics.thehardik.in) | GA4, Search Console and Lighthouse dashboards inside Sanity Studio | [![npm](https://img.shields.io/npm/v/sanity-plugin-analytics?style=flat-square&color=555&label=npm)](https://www.npmjs.com/package/sanity-plugin-analytics) [![downloads](https://img.shields.io/npm/dt/sanity-plugin-analytics?style=flat-square&color=555)](https://www.npmjs.com/package/sanity-plugin-analytics) |
+| [Pixelkraft](https://pixelkraft.thehardik.in) | Turn any image into pixel art in the browser, with control over pixel size and palette | [![live](https://img.shields.io/badge/live-pixelkraft.thehardik.in-555?style=flat-square)](https://pixelkraft.thehardik.in) |
 
 ### Stack
 
