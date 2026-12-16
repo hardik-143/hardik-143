@@ -14,7 +14,7 @@ Full-stack engineer based in Ahmedabad, India. I build content platforms on Next
 
 Most of my work sits between the frontend and the CMS: multi-tenant Next.js architectures that run many sites from one codebase, structured content modelling, and the editorial tooling that keeps content teams fast without a developer in the loop.
 
-- **4.5+ years** shipping production web apps, front to back
+- **5+ years** shipping production web apps, front to back
 - **12+ live sites** running on a single shared Next.js + Sanity codebase
 - **Sanity plugin author**, with tools used by teams building on Sanity Studio
 - **Writing** about Next.js, Sanity and content architecture at [thehardik.in](https://thehardik.in)
