@@ -31,27 +31,20 @@ I write about Next.js, Sanity and content architecture on [thehardik.in](https:/
 
 ## Projects
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3><a href="https://sanity-plugin-seofields.thehardik.in">sanity-plugin-seofields</a></h3>
-      <p>SEO for Sanity Studio: meta tags, Open Graph, Schema.org JSON-LD, an audit dashboard and frontend helpers.</p>
-      <a href="https://www.npmjs.com/package/sanity-plugin-seofields"><img src="https://img.shields.io/npm/v/sanity-plugin-seofields?style=flat-square&color=F03E2F&label=npm" alt="npm version" /></a>
-      <a href="https://www.npmjs.com/package/sanity-plugin-seofields"><img src="https://img.shields.io/npm/dt/sanity-plugin-seofields?style=flat-square&color=555" alt="downloads" /></a>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://sanity-plugin-analytics.thehardik.in">sanity-plugin-analytics</a></h3>
-      <p>GA4, Search Console and Lighthouse dashboards, right inside Sanity Studio.</p>
-      <a href="https://www.npmjs.com/package/sanity-plugin-analytics"><img src="https://img.shields.io/npm/v/sanity-plugin-analytics?style=flat-square&color=F03E2F&label=npm" alt="npm version" /></a>
-      <a href="https://www.npmjs.com/package/sanity-plugin-analytics"><img src="https://img.shields.io/npm/dt/sanity-plugin-analytics?style=flat-square&color=555" alt="downloads" /></a>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://pixelkraft.thehardik.in">Pixelkraft</a></h3>
-      <p>Turn any image into pixel art in the browser, with control over pixel size and palette.</p>
-      <a href="https://pixelkraft.thehardik.in"><img src="https://img.shields.io/badge/live-pixelkraft.thehardik.in-555?style=flat-square" alt="live site" /></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://sanity-plugin-seofields.thehardik.in"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/project-seofields-dark.svg" />
+    <img src="assets/project-seofields-light.svg" alt="sanity-plugin-seofields: the complete SEO toolkit for Sanity Studio" width="32%" />
+  </picture></a>
+  <a href="https://sanity-plugin-analytics.thehardik.in"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/project-analytics-dark.svg" />
+    <img src="assets/project-analytics-light.svg" alt="sanity-plugin-analytics: GA4, Search Console and Lighthouse dashboards inside Sanity Studio" width="32%" />
+  </picture></a>
+  <a href="https://pixelkraft.thehardik.in"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/project-pixelkraft-dark.svg" />
+    <img src="assets/project-pixelkraft-light.svg" alt="Pixelkraft: turn any image into pixel art in the browser" width="32%" />
+  </picture></a>
+</p>
 
 ## Stack
 

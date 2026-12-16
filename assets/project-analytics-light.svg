@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="210" viewBox="0 0 300 210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="298" height="208" rx="14" fill="#ffffff" stroke="#d1d9e0"/>
+<rect x="24" y="24" width="28" height="4" rx="2" fill="#F03E2F"/>
+<text x="24" y="50" font-size="11" font-weight="600" letter-spacing="1.2" fill="#F03E2F">SANITY PLUGIN</text>
+<text x="24" y="78" font-size="19" font-weight="700" fill="#1f2328">sanity-plugin-analytics</text>
+<text x="24" y="106" font-size="13.5" fill="#59636e">GA4, Search Console and Lighthouse</text>
+<text x="24" y="126" font-size="13.5" fill="#59636e">dashboards, right inside Sanity</text>
+<text x="24" y="146" font-size="13.5" fill="#59636e">Studio. No tab-switching.</text>
+<line x1="24" y1="164" x2="276" y2="164" stroke="#eaeef2"/>
+<text x="24" y="190" font-size="15" fill="#59636e"><tspan font-weight="700" fill="#1f2328">3k+</tspan>  downloads on npm</text>
+<text x="276" y="190" text-anchor="end" font-size="16" font-weight="600" fill="#59636e">↗</text>
+</svg>
