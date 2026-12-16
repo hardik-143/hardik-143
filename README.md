@@ -16,13 +16,10 @@
 
 <br />
 
-<table>
-  <tr>
-    <td align="center" width="200"><h2>5+</h2>years shipping<br />production web apps</td>
-    <td align="center" width="200"><h2>12+</h2>live sites on one<br />shared codebase</td>
-    <td align="center" width="200"><h2>3</h2>Sanity plugins<br />on npm</td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
+  <img src="assets/stats-light.svg" alt="5+ years shipping production apps · 12+ live sites on one codebase · 3 Sanity plugins on npm" width="100%" />
+</picture>
 
 </div>
 
